@@ -1,0 +1,61 @@
+body.visual{background:#f5f5f5;color:#111}
+body.visual main{padding:18px 14px 110px}
+body.visual header h1,body.visual h2,body.visual h3,body.visual .sport{font-family:Impact,'Arial Narrow',system-ui,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:-.5px}
+body.visual header h1{font-size:30px;line-height:1}
+body.visual small,body.visual .muted,body.visual label{color:#555}
+body.visual section{background:white;border:1px solid #ddd;box-shadow:0 3px 10px #0000000c;border-radius:12px}
+body.visual button{background:#c90000;color:white;border-color:#c90000}
+body.visual button.secondary{background:#222;color:white}
+body.visual input,body.visual select,body.visual textarea{background:white;color:#111;border-color:#aaa;color-scheme:light}
+body.visual nav{background:white;border-color:#ddd}
+body.visual nav button{background:white;color:#222;border:0}
+body.visual nav button.active{color:#c90000;border-bottom:3px solid #c90000}
+body.visual .accent,body.visual summary{color:#b90000}
+body.visual .warning{color:#9c2600}
+body.visual .bar{background:#ddd}
+body.visual .bar i{background:#d00000}
+body.visual .set input[type=checkbox]{accent-color:#c90000}
+body.visual td,body.visual th{border-color:#ddd}
+.redhero{position:relative;overflow:hidden;min-height:190px;padding:20px 12px;background:linear-gradient(125deg,#fff 0 49%,#e60000 49% 75%,#a00000 75%);border-radius:12px}
+.redhero svg{position:absolute;right:-12px;bottom:0;width:53%;height:100%;opacity:.92}
+.redhero .goal{position:relative;z-index:1;font-size:clamp(46px,13vw,90px);line-height:1;color:#c90000;text-shadow:1px 1px white}
+.redhero .goal small{font-size:20px;color:#111}
+.redmetrics{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px}
+.redmetrics b{display:block;font-size:clamp(20px,6vw,32px)}
+.redclubs{display:flex;gap:6px;justify-content:space-between}
+.redclub{flex:1;min-width:0;text-align:center}
+.redclub svg{width:100%;max-width:80px}
+.rednext{background:linear-gradient(120deg,#b00000,#e00000)!important;color:white!important}
+.rednext small,.rednext label{color:white!important}
+.rednext button{background:white!important;color:#b00000!important}
+.redweeks{display:flex;gap:3px;margin:12px 0}
+.redweeks span{flex:1;height:13px;transform:skew(-12deg);background:#ddd}
+.redphases{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;font-size:12px}
+.redphases strong{color:#b00000}
+.rednext select{color:#111!important}
+.redhero .sport{position:relative;z-index:1}
+.redhero .goal small{color:#111}
+.redhero svg{pointer-events:none}
+body.visual header>img{display:none}
+body.visual header{margin-bottom:12px}
+body.visual main{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+body.visual .redhero{min-height:0;aspect-ratio:2/1;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;background:linear-gradient(90deg,#fff 0%,#fff 20%,#ffffff00 55%),url('../assets/redline-hero.webp') center/cover no-repeat,#fff;border-radius:0;border-bottom:2px solid #d00000}
+body.visual .redhero .goal{font-size:clamp(44px,14vw,86px);line-height:.95}
+body.visual .redhero .goal small{font-size:clamp(14px,4vw,22px)}
+body.visual .redhero .sport{max-width:48%}
+body.visual .redhero .goal{max-width:none}
+body.visual .redhero .goal svg,body.visual .redhero .sport svg{position:static;width:20px;height:20px;vertical-align:middle;opacity:1}
+body.visual section{border:0;box-shadow:0 4px 12px #0000000e;margin:10px 0;padding:12px}
+body.visual nav button{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;font-weight:800;text-transform:uppercase;min-width:0}
+body.visual nav svg{width:24px;height:24px}
+body.visual .redmetrics small{font-size:11px}
+body.visual .rednext .line{align-items:center}
+body.visual .redclub svg{max-width:76px}
+body.visual .redphases span{display:flex;align-items:center;gap:4px}
+body.visual .redphases strong{background:#c90000;color:white;padding:4px 6px;border-radius:12px}
+body.visual .redweeks span{height:12px}
+body.visual .rednext{background:linear-gradient(115deg,#c90000,#850000)!important}
+body.visual .rednext h2{font-size:clamp(24px,7vw,36px)}
+body.visual .rednext .line b{white-space:nowrap}
+body.visual .rednext button{min-height:44px}
+body.visual .redhero .sport:first-child{font-size:clamp(14px,4vw,22px)}
