@@ -1,5 +1,5 @@
-const CACHE='bench-meter-v1.3.0';
-const SHELL=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png'];
+const CACHE='bench-meter-v1.3.1';
+const SHELL=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./assets/redline-hero.webp'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL.map(url=>new Request(url,{cache:'reload'}))))));
 self.addEventListener('message',e=>{if(e.data?.type==='SKIP_WAITING')e.waitUntil(self.skipWaiting())});
 self.addEventListener('activate',e=>e.waitUntil((async()=>{await Promise.all((await caches.keys()).filter(k=>k!==CACHE&&(k.startsWith('bench-meter-')||k==='setpoint-v1')).map(k=>caches.delete(k)));await self.clients.claim()})()));
