@@ -153,3 +153,7 @@ python -m http.server 8000
 ```
 
 Open http://localhost:8000 in your browser. Localhost is useful for development; use the deployed HTTPS address for installation on your phone.
+
+## REDLINE visual artwork (v1.3.1)
+
+Visual mode uses a locally bundled photographic hero at `assets/redline-hero.webp` (recommended 1200 × 600, no embedded text). Add this file before merging or deploying v1.3.1: it is required by the offline precache. The goal remains dynamic. Visual mode hides the header logo, uses inline navigation icons and refined strength shields; Basic mode and the installed app icon remain unchanged. The artwork is cached for offline use after a successful service worker installation. No external image service is required.
