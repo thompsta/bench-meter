@@ -1,0 +1,11 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const vm=require('node:vm');
+const html=fs.readFileSync('index.html','utf8');
+const sw=fs.readFileSync('sw.js','utf8');
+const shell=JSON.parse(sw.match(/const SHELL=(\[[\s\S]*?\]);/)[1]);
+test('all precache files exist',()=>{for(const path of shell)assert.ok(fs.existsSync(path),path)});
+test('all local HTML resources are precached',()=>{for(const [,path] of html.matchAll(/(?:src|href)="([^"]+)"/g))assert.ok(shell.includes('./'+path),path)});
+test('scripts parse in shared scope',()=>{const scripts=[...html.matchAll(/<script src="([^"]+)"/g)].map(([,p])=>fs.readFileSync(p,'utf8'));new vm.Script(scripts.join('\n'));new vm.Script(sw)});
+test('manifest icons are precached',()=>{for(const icon of JSON.parse(fs.readFileSync('manifest.json','utf8')).icons)assert.ok(shell.includes('./'+icon.src))});
