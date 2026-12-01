@@ -32,6 +32,19 @@ Open the deployed website in your browser. In supported browsers, you can also i
 
 You do not need to install the app to use it. An internet connection is needed for the initial successful load; offline use is supported afterward.
 
+## Choose your Bench Meter experience
+
+Bench Meter offers two presentation modes within the same app:
+
+- **Bench Meter Basic:** The original slate and sage interface, with a compact, straightforward workout dashboard.
+- **Bench Meter Visual:** A high-contrast REDLINE-inspired white and red interface with athletic typography, barbell graphics, strength-club shields, goal progress, a prominent next-workout card and a segmented 12-week phase tracker.
+
+Choose your mode during initial setup, or open **Settings → Appearance**, select Basic or Visual, and tap **Save configuration**. Existing users default to Basic. Your selection persists locally and is included in JSON backups. Both modes share the same programming, equipment settings, workout history, exports and offline support. Switching modes does not reset your plan or change prescribed loads.
+
+Visual goal progress is based on your reported raw 1RM divided by your goal. Strength clubs reflect your current reported raw max, not assisted lifts or estimated maxes. Plan progress reflects logged sessions out of 24; partially completed sessions can count under the existing logging rules. The phase tracker distinguishes completed weeks from partially logged weeks. Recovery days are explicitly identified; there is no daily workout streak requirement.
+
+Visual graphics are embedded SVG and CSS with system font fallbacks, so no external image or font service is required.
+
 ## Your first workout
 
 1. Review your starting bench press max and program settings.
