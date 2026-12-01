@@ -40,7 +40,7 @@ You do not need to install the app to use it. An internet connection is needed f
 4. Warm up gradually before your working sets.
 5. Check off each set you actually complete.
 6. Enter the actual weight, repetitions and RPE (optional).
-7. Record any joint discomfort and session notes.
+7. Rate discomfort in five areas: right shoulder, right elbow, left shoulder, left elbow and low back. Choose None, Mild, Moderate, Severe or Unknown for each area, and add session notes. Moderate or severe discomfort in any area triggers a conservative load reduction and a warning to pause aggravating pressing and seek assessment. An upward adjustment requires all five areas to be rated None. Older workouts retain their original ratings; newly tracked areas are shown as Not recorded.
 8. Save the workout.
 
 Do not check off sets you skipped or did not complete. Accurate records are more useful than perfect-looking records.
