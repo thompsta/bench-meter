@@ -47,7 +47,7 @@ Do not check off sets you skipped or did not complete. Accurate records are more
 
 ## Understanding your program
 
-Bench Meter uses structured training blocks to develop strength while managing fatigue. The existing four-week block contains eight submitted sessions. Review your performance and readiness before continuing beyond the block.
+Bench Meter uses structured training blocks to develop strength while managing fatigue. The 12-week program contains 24 sessions across four phases: foundation (weeks 1–4), strength development (5–7), intensification (8–10), and peaking and retest preparation (11–12). The Program tab shows projected prescriptions for every upcoming session. Retesting is not an automatic workout; review readiness and update your max in Settings when appropriate.
 
 A **training max** is a reference weight used to calculate training loads. It is not necessarily the same as your tested one-repetition maximum (1RM).
 
