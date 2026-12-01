@@ -53,6 +53,19 @@ A **training max** is a reference weight used to calculate training loads. It is
 
 Future loads may adapt conservatively based on performance. Your reported max remains fixed unless reassessed and updated. Future prescriptions are projections, not guarantees; review them after a max retest or meaningful changes in performance.
 
+### Optional bench variations
+
+Enable board press or Sling Shot in Settings, and select your equipment. Both are disabled by default. The primary raw bench remains unchanged. Week 6 and 10 secondary sessions use board press, and week 8 uses Sling Shot when enabled and the last session has no discomfort in all five areas. Other secondary sessions remain paused bench. You can manually substitute enabled variations during weeks 5–10 before opening the logger.
+
+| Variation | Reference range (% raw 1RM) | Starting prescription |
+| --- | --- | --- |
+| Board press | 80–95% | 3 × 3 @ 7 |
+| Sling Shot | 85–100% | 3 × 2 @ 7 |
+
+The app starts at the lower end, rounds to 5 lb and applies any negative load adjustment. The upper end is a reference, not a target to reach automatically. Equipment assistance varies; reduce load if effort exceeds the target. Use a competent spotter and safety arms. Advanced supramaximal overload is not automatically prescribed. Any non-None or missing discomfort rating in the latest session blocks overload substitutions. Stop aggravating pressing if pain occurs.
+
+Variation performance is shown separately in Progress and equipment is recorded in History and exports. Assisted or partial-range sets cannot increase the raw training offset or contribute to the raw estimated max. Pain can still reduce the raw offset. Existing backups remain compatible.
+
 ### Reading a prescription
 
 For example, **175 lb × 8 @ 7** means lift 175 pounds for eight repetitions, aiming for an RPE of 7. The number after the @ symbol is the effort target, not an additional repetition count.
