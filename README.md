@@ -1,2 +1,129 @@
-# Bench Meter v1
-Static, local-first PWA. Deploy this folder to any HTTPS static host (e.g. GitHub Pages). No build step. For desktop local testing run `python -m http.server 8000` and open localhost:8000. On iPhone open deployed HTTPS URL in Safari, Share > Add to Home Screen. Offline works after first successful online load. Data is local to the browser/app origin; export JSON backups regularly. CSV is for analysis; JSON restores state. Four-week block stops after eight submitted sessions. No cloud sync or medical assessment. Future loads adapt conservatively; reported max remains fixed. Review pain and progression before continuing. 
+# Bench Meter
+
+**Measure. Train. Progress.**
+
+Bench Meter is a mobile-friendly bench press training companion designed to help you build strength through structured programming, consistent workout logging, and manageable progression.
+
+Rather than guessing what to lift each day or pushing every set to failure, follow prescribed weights, repetitions and effort targets, then record how the workout actually went.
+
+## Getting started
+
+### Install on iPhone or iPad
+
+Bench Meter is a Progressive Web App (PWA). You can install it directly from your browser without visiting the App Store.
+
+1. Open the deployed Bench Meter website in Safari.
+2. Tap the Share button (the square with an upward arrow). Depending on your Safari layout, it may be inside the menu.
+3. Scroll down and select **Add to Home Screen**.
+4. Enable **Open as Web App** if offered.
+5. Tap **Add**.
+6. Launch Bench Meter from its new Home Screen icon.
+
+### Install on Android
+
+1. Open the deployed website in Chrome.
+2. Tap the three-dot menu.
+3. Select **Install app** or **Add to Home screen**, depending on your browser.
+4. Confirm and launch from your home screen.
+
+### Use on a computer
+
+Open the deployed website in your browser. In supported browsers, you can also install it using the install icon in the address bar or the browser menu.
+
+You do not need to install the app to use it. An internet connection is needed for the initial successful load; offline use is supported afterward.
+
+## Your first workout
+
+1. Review your starting bench press max and program settings.
+2. Open **Home** to find your workout.
+3. Review the prescribed weight, sets, repetitions and target RPE.
+4. Warm up gradually before your working sets.
+5. Check off each set you actually complete.
+6. Enter the actual weight, repetitions and RPE (optional).
+7. Record any joint discomfort and session notes.
+8. Save the workout.
+
+Do not check off sets you skipped or did not complete. Accurate records are more useful than perfect-looking records.
+
+## Understanding your program
+
+Bench Meter uses structured training blocks to develop strength while managing fatigue. The existing four-week block contains eight submitted sessions. Review your performance and readiness before continuing beyond the block.
+
+A **training max** is a reference weight used to calculate training loads. It is not necessarily the same as your tested one-repetition maximum (1RM).
+
+Future loads may adapt conservatively based on performance. Your reported max remains fixed unless reassessed and updated. Future prescriptions are projections, not guarantees; review them after a max retest or meaningful changes in performance.
+
+### Reading a prescription
+
+For example, **175 lb × 8 @ 7** means lift 175 pounds for eight repetitions, aiming for an RPE of 7. The number after the @ symbol is the effort target, not an additional repetition count.
+
+### What is RPE?
+
+**Rating of Perceived Exertion (RPE)** describes how hard a set feels. In strength training, it is commonly estimated using **Reps in Reserve (RIR)** — how many additional repetitions you believe you could complete with good form.
+
+| RPE | Reps in reserve | How it feels |
+| --- | --- | --- |
+| 10 | 0 | Maximum effort |
+| 9 | 1 | Very hard |
+| 8 | 2 | Challenging |
+| 7 | 3 | Moderate effort |
+| 6 | About 4 | Comfortable effort |
+| 5 or below | About 5 or more | Easy effort |
+
+Lower RPE values are less precise. Half-point ratings, where supported, can describe effort between whole-number ratings.
+
+**Example:** If your prescription is 175 lb × 8 @ 7, finish the eighth rep with approximately three good repetitions left in reserve.
+
+- Could have done three more? Log RPE 7.
+- Could have done only one more? Log RPE 9.
+- Could have done no more? Log RPE 10.
+- Could have done five or more? Log approximately RPE 5 or lower.
+
+Record your actual effort, not the prescribed target. RPE is subjective and improves with practice. You do not need to train to failure to measure it.
+
+### Why effort matters
+
+Strength fluctuates with sleep, nutrition, stress and accumulated fatigue. RPE helps put your completed weights and repetitions into context. The objective is to apply enough training stimulus to improve while retaining the ability to recover.
+
+## Navigating Bench Meter
+
+| Tab | Purpose |
+| --- | --- |
+| Home | Find and log your workout. |
+| Program | Review your training prescriptions. |
+| Progress | Review your strength and training trends. |
+| History | Review completed workout records. |
+| Settings | Manage app settings and check for updates. |
+
+## Your data and backups
+
+Bench Meter is local-first. Training data is stored locally in your browser or installed web app, associated with the website origin. There is no cloud synchronization.
+
+- **JSON export:** Use for backups and restoring your training state.
+- **CSV export:** Use for analysis in a spreadsheet; it is not a full restore backup.
+
+Export a JSON backup regularly, especially before switching devices, clearing browser data, or reinstalling. Keep it somewhere safe outside the app. Clearing website data or changing the hosting address may make existing records inaccessible. Do not assume your phone and computer share training history.
+
+## App updates
+
+Open **Settings → Check for updates** while connected to the internet. Follow any update prompts and reopen the app if necessary. Keep a current JSON backup before updating.
+
+If installation or offline access is not working, verify that you are opening the deployed HTTPS website rather than a downloaded HTML file. Browser support and installation menus can vary.
+
+## Training safely
+
+Use appropriate warm-ups, good technique, and a spotter or properly adjusted safety arms when benching. Stop aggravating movements and do not push through sharp or worsening pain. Review pain and progression before continuing. Bench Meter is a training aid, not a medical assessment tool.
+
+## Hosting and development
+
+Bench Meter is a static PWA with no build step. Deploy the application folder to an HTTPS static host such as GitHub Pages.
+
+For GitHub Pages, configure the repository's Pages settings to publish the branch and folder containing the application, then use the published HTTPS URL to access and install it.
+
+For local desktop testing, run the following from the application directory:
+
+```sh
+python -m http.server 8000
+```
+
+Open http://localhost:8000 in your browser. Localhost is useful for development; use the deployed HTTPS address for installation on your phone.
